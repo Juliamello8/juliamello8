@@ -10,7 +10,7 @@ A lot of what I build is for the public sector, so accessibility (WCAG, VLibras)
 
 ## Projects
 
-The [Portal da Transparência da ALEP](https://transparencia.assembleia.pr.leg.br/) is Paraná's legislative transparency portal. I redesigned and developed it, organizing the content around what people search for the most and connecting it to SIAFIC in real time. It scored 100% on Atricon's audit criteria and got the Selo Diamante, their highest rating.
+The [Portal da Transparência da ALEP](https://transparencia.assembleia.pr.leg.br/) is Paraná's legislative transparency portal. I redesigned and developed it, organizing the content around what people search for the most and connecting it to SIAFIC in real time. It scored twice 100% on Atricon's audit criteria and got the Selo Diamante, their highest rating.
 
 [TradeSaaS / Iarandu](https://www.iarandu.com.br/) is a document management SaaS for the trade marketing operation of one of the largest ad agencies in Paraná. The approval flow involves suppliers, operations and management, and each role has its own permissions and screens. It has 900+ users and 3,800+ documents generated so far.
 
